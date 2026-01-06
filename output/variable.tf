@@ -7,11 +7,11 @@ variable "region" {
 variable "ami" {
   type        = string
   default     = "ami-068c0051b15cdb816"
-  description = "AMI ID"
+  description = "AWS ami"
 }
 
-variable "instance_type" {
+variable "instance" {
   type        = string
-  default     = "t3.micro"
-  description = "instance-type"
+  default     = "t2.micro"
+  description = "AWS instance type"
 }
